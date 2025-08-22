@@ -1,0 +1,46 @@
+[package]
+name = "defensive-beacon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.11", features = ["json", "stream"] }
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+base64 = "0.21"
+hostname = "0.3"
+whoami = "1.4"
+sysinfo = "0.30"
+libc = "0.2"
+
+# 截图功能
+screenshot-rs = "0.1"
+
+# 音频录制
+cpal = "0.15"
+hound = "3.5"
+
+# 文件操作
+walkdir = "2.3"
+tokio-util = "0.7"
+
+# 日志
+log = "0.4"
+env_logger = "0.10"
+
+# For screenshot functionality
+# screenshots = "0.5"
+
+# For audio recording
+# cpal = "0.15"
+# hound = "3.5"
+
+# For file operations
+# walkdir = "2.3"
+
+[dev-dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
